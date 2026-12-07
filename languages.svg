@@ -134,13 +134,13 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 72.097%;
+  width: 72.086%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 12.327%;
+  width: 12.325%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 11.602%;
+  width: 11.615%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 1.785%;
@@ -149,7 +149,7 @@ div.ellipsis {
   width: 1.031%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 0.522%;
+  width: 0.521%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
   width: 0.166%;
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">72.10%</span>
+  <span class="percent">72.09%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -250,7 +250,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">11.60%</span>
+  <span class="percent">11.62%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
