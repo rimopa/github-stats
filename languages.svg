@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f1e05a; 
-  width: 72.055%;
+  width: 72.004%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 12.320%;
+  width: 12.311%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 11.654%;
+  width: 11.717%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 1.784%;
+  width: 1.783%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 1.031%;
+  width: 1.030%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
   width: 0.521%;
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">72.05%</span>
+  <span class="percent">72.00%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -234,7 +234,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C#</span>
-  <span class="percent">12.32%</span>
+  <span class="percent">12.31%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -250,7 +250,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">11.65%</span>
+  <span class="percent">11.72%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -362,7 +362,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">0.09%</span>
+  <span class="percent">0.08%</span>
 </li>
 <li style="animation-delay: 1650ms;">
   <svg 
